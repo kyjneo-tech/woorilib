@@ -98,7 +98,7 @@ export default function AboutPage() {
           사이트 운영 비용은 페이지에 표시되는 광고 수익으로 충당합니다.
         </p>
         <p>
-          오류 정정 요청이나 제안은 사이트 운영 채널을 통해 받고 있으며, 확인되는 대로 글에 반영하고
+          오류 정정 요청이나 제안은 <a href="mailto:kyjneo@gmail.com">kyjneo@gmail.com</a>으로 받고 있으며, 확인되는 대로 글에 반영하고
           수정 날짜를 표시합니다. 개인정보 처리에 관한 내용은{" "}
           <Link href="/privacy">개인정보처리방침</Link>에서 확인할 수 있습니다.
         </p>

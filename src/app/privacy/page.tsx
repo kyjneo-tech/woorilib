@@ -120,7 +120,7 @@ export default function PrivacyPage() {
         <p>
           이용자는 자신에 관한 개인정보의 열람·정정·삭제·처리정지를 요구할 수 있습니다. 사이트가
           직접 보관하는 개인정보가 없는 경우에는 해당 사실을 안내해 드립니다. 요청은 아래 문의
-          채널로 접수해 주시면 지체 없이 처리합니다.
+          이메일로 접수해 주시면 지체 없이 처리합니다.
         </p>
 
         <h2>7. 아동의 개인정보</h2>
@@ -136,7 +136,7 @@ export default function PrivacyPage() {
         <ul>
           <li>운영: {SITE.name} ({SITE.url})</li>
           <li>개인정보 보호책임자: {SITE.name} 운영자</li>
-          <li>문의: 사이트 운영 채널을 통해 접수</li>
+          <li>문의: <a href="mailto:kyjneo@gmail.com">kyjneo@gmail.com</a></li>
         </ul>
 
         <h2>9. 고지 의무</h2>
