@@ -49,6 +49,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${SITE.url}/tools/unemployment-benefit`,
+      lastModified: new Date("2026-12-07T09:00:00+09:00"),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
       url: `${SITE.url}/tools`,
       lastModified: new Date(`${newestUpdate || "2026-11-15"}T09:00:00+09:00`),
       changeFrequency: "monthly",
