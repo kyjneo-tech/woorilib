@@ -40,6 +40,13 @@ const TOOLS = [
     tags: ["자동차세", "12월 2기분", "지방교육세"],
   },
   {
+    href: "/tools/annual-leave-pay",
+    title: "2026 연차수당 계산기 — 미사용 연차 일수로 정산액 계산",
+    description:
+      "시급, 근속 개월 수, 사용한 연차로 발생 연차와 미사용 연차수당을 계산해요. 근속연수별 계산 예시가 있어요.",
+    tags: ["연차수당", "미사용 연차", "퇴직 정산"],
+  },
+  {
     href: "/tools/weekly-holiday-pay",
     title: "2026 주휴수당 계산기 — 시급·근무시간으로 월급 환산",
     description:
