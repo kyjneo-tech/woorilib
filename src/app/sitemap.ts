@@ -37,6 +37,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${SITE.url}/tools/net-pay`,
+      lastModified: new Date("2026-12-09T14:30:00+09:00"),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
       url: `/tools/annual-leave-pay`,
       lastModified: new Date("2026-12-08T09:00:00+09:00"),
       changeFrequency: "weekly",
