@@ -37,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `/tools/freelancer-3-3`,
+      url: `${SITE.url}/tools/freelancer-3-3`,
       lastModified: new Date("2026-12-10T14:30:00+09:00"),
       changeFrequency: "weekly",
       priority: 0.9,
@@ -107,4 +107,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [...staticPages, ...postPages];
 }
+
 
