@@ -68,6 +68,13 @@ const TOOLS = [
   },
 
   {
+    href: "/tools/income-tax",
+    title: "종합소득세 계산기 — 3.3% 낸 프리랜서 5월 환급·추가납부 어림 계산",
+    description:
+      "총수입, 필요경비, 소득공제, 이미 낸 세금으로 과세표준·세율·결정세액과 5월 환급 또는 추가 납부액을 계산해요.",
+    tags: ["종합소득세", "5월 신고", "프리랜서"],
+  },
+  {
     href: "/tools/freelancer-3-3",
     title: "프리랜서 3.3% 계산기 — 세전·실수령액 양방향 계산",
     description:
@@ -339,4 +346,5 @@ export default function ToolsPage() {
     </>
   );
 }
+
 

@@ -37,6 +37,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${SITE.url}/tools/income-tax`,
+      lastModified: new Date("2026-12-11T14:30:00+09:00"),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
       url: `${SITE.url}/tools/freelancer-3-3`,
       lastModified: new Date("2026-12-10T14:30:00+09:00"),
       changeFrequency: "weekly",
@@ -49,7 +55,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `/tools/annual-leave-pay`,
+      url: `${SITE.url}/tools/annual-leave-pay`,
       lastModified: new Date("2026-12-08T09:00:00+09:00"),
       changeFrequency: "weekly",
       priority: 0.9,
@@ -107,5 +113,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [...staticPages, ...postPages];
 }
+
 
 
