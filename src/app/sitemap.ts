@@ -37,6 +37,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${SITE.url}/tools/gift-tax`,
+      lastModified: new Date("2026-12-14T14:30:00+09:00"),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
       url: `${SITE.url}/tools/broker-fee`,
       lastModified: new Date("2026-12-13T14:30:00+09:00"),
       changeFrequency: "weekly",
@@ -125,6 +131,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [...staticPages, ...postPages];
 }
+
 
 
 
