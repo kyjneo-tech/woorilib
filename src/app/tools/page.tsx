@@ -19,6 +19,34 @@ export const metadata: Metadata = {
 
 const TOOLS = [
   {
+    href: "/tools/acquisition-tax",
+    title: "2026 취득세 계산기 — 주택 매매가·주택 수로 계산",
+    description:
+      "주택 취득가액, 보유 주택 수, 면적으로 취득세·지방교육세·농어촌특별세를 계산해요.",
+    tags: ["취득세", "부동산", "다주택 중과"],
+  },
+  {
+    href: "/tools/gift-tax",
+    title: "2026 증여세 계산기 — 관계별 공제와 10년 합산",
+    description:
+      "증여재산공제와 누진세율, 신고세액공제 3%까지 계산해요.",
+    tags: ["증여세", "증여재산공제", "신고세액공제"],
+  },
+  {
+    href: "/tools/broker-fee",
+    title: "부동산 중개수수료 계산기 — 매매·전세·월세 상한요율",
+    description:
+      "법정 상한요율과 한도액으로 중개보수와 부가세를 계산해요.",
+    tags: ["중개수수료", "전월세", "매매"],
+  },
+  {
+    href: "/tools/vat",
+    title: "부가가치세 계산기 — 공급가액·합계·간이과세",
+    description:
+      "공급가액과 합계금액으로 부가세를 계산하고 간이과세자 납부세액을 확인해요.",
+    tags: ["부가세", "간이과세", "사업자"],
+  },
+  {
     href: "/tools/card-deduction",
     title: "2026 연말정산 카드 소득공제 계산기",
     description:
@@ -346,6 +374,7 @@ export default function ToolsPage() {
     </>
   );
 }
+
 
 
 
