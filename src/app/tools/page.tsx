@@ -19,6 +19,12 @@ export const metadata: Metadata = {
 
 const TOOLS = [
   {
+    href: "/tools/health-insurance",
+    title: "2026 건강보험료 계산기 — 월급으로 직장인 보험료 계산",
+    description:
+      "월 총급여와 비과세 수당으로 건강보험료와 장기요양보험료 본인 부담액을 계산해요.",
+    tags: ["건강보험료", "장기요양", "4대보험"],
+  {
     href: "/tools/acquisition-tax",
     title: "2026 취득세 계산기 — 주택 매매가·주택 수로 계산",
     description:
@@ -374,6 +380,7 @@ export default function ToolsPage() {
     </>
   );
 }
+
 
 
 
