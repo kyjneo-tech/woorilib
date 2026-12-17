@@ -19,6 +19,13 @@ export const metadata: Metadata = {
 
 const TOOLS = [
   {
+    href: "/tools/rent-conversion",
+    title: "전월세 전환율 계산기 — 전세·월세 서로 바꿔 계산",
+    description:
+      "기준금리와 보증금으로 법정 상한 전환율을 적용해 월세나 전세금을 계산해요.",
+    tags: ["전월세", "전환율", "임대차"],
+  },
+  {
     href: "/tools/health-insurance",
     title: "2026 건강보험료 계산기 — 월급으로 직장인 보험료 계산",
     description:
@@ -381,6 +388,7 @@ export default function ToolsPage() {
     </>
   );
 }
+
 
 
 
