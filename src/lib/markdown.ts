@@ -1,6 +1,8 @@
 import { marked } from "marked";
 
 marked.setOptions({ gfm: true, breaks: false });
+// 범위 표기 7~8월이 취소선으로 깨지지 않게 물결표 취소선 문법을 끈다(~~ 두 개 문법만 유지).
+marked.use({ tokenizer: { del(src: string) { const m = /^~~(?=\S)([\s\S]*?\S)~~/.exec(src); if (m) return { type: "del", raw: m[0], text: m[1], tokens: this.lexer.inlineTokens(m[1]) }; return undefined; } } });
 
 export type TocItem = {
   id: string;
