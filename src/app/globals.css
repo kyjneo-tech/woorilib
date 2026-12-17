@@ -2636,3 +2636,80 @@ ol {
   line-height: 1.6;
   color: var(--muted);
 }
+
+/* ---- 2026-12-18 모바일 가독성 보강 (web-design-guidelines 점검 결과) ---- */
+.input,
+.select {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: #fff;
+  font-family: inherit;
+  font-size: 16px;
+  color: var(--ink);
+  touch-action: manipulation;
+}
+
+.input:focus-visible,
+.select:focus-visible {
+  outline: 2px solid var(--accent, #1f5d46);
+  outline-offset: 1px;
+}
+
+.result__list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+.tool-doc table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 1.2em 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--paper-raised);
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+
+.tool-doc th,
+.tool-doc td {
+  padding: 9px 12px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+
+.tool-doc thead th {
+  background: #f3f1ea;
+  font-weight: 650;
+}
+
+@media (max-width: 720px) {
+  .table-wrap table {
+    font-size: 13.5px;
+  }
+
+  .table-wrap th,
+  .table-wrap td {
+    padding: 8px 10px;
+  }
+
+  .table-wrap thead th {
+    white-space: normal;
+  }
+
+  .tool-doc table {
+    font-size: 13.5px;
+  }
+}
