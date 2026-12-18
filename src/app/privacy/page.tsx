@@ -113,6 +113,7 @@ export default function PrivacyPage() {
         <ul>
           <li>호스팅 및 콘텐츠 전송: Vercel Inc. (사이트 접속 로그 처리)</li>
           <li>광고 게재: Google LLC (광고 쿠키 및 광고 성과 측정)</li>
+          <li>방문 통계 분석: Google LLC (Google Analytics, 방문 수와 이용 경로 등 통계 수집)</li>
           <li>웹폰트·정적 자원 전송: jsDelivr, Google Fonts</li>
         </ul>
 
