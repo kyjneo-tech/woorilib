@@ -4,6 +4,7 @@ import { AdSlot } from "@/components/AdSlot";
 import { PostCard } from "@/components/PostCard";
 import { CATEGORY_LIST } from "@/lib/categories";
 import { formatKoreanDate, getAllPosts, getPostsByCategory } from "@/lib/posts";
+import { TOOLS } from "@/lib/tools";
 
 export const metadata: Metadata = {
   title: "우리집 라이브러리 — 연말정산·보험·생활 테크 실용 가이드",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 export default function HomePage() {
-  const posts = getAllPosts();
+  const posts = [...getAllPosts()].sort((a, b) => (a.updated < b.updated ? 1 : a.updated > b.updated ? -1 : a.date < b.date ? 1 : -1));
   const [lead, ...rest] = posts;
   const latest = rest.slice(0, 6);
 
@@ -41,23 +42,25 @@ export default function HomePage() {
 
       <section className="section" style={{ paddingBottom: 0 }}>
         <div className="wrap">
-          <div className="tool-teaser">
-            <div>
-              <p className="tool-teaser__label">계산기</p>
-              <h2 className="tool-teaser__title">2026 연말정산 카드 소득공제 계산기</h2>
-              <p className="tool-teaser__desc">
-                총급여 25% 문턱, 2026년에 바뀐 자녀 수별 기본한도, 전통시장·대중교통 추가공제까지
-                계산합니다. 남은 12월에 어느 카드로 얼마를 써야 몇 원을 더 아끼는지도 함께
-                알려 드립니다.
-              </p>
-            </div>
-            <Link className="tool-teaser__cta" href="/tools/card-deduction">
-              내 공제액 계산하기 →
+          <div className="section__head">
+            <h2 className="section__title">새 계산기</h2>
+            <Link className="section__more" href="/tools">
+              계산기 전체 보기 →
             </Link>
+          </div>
+          <div className="grid grid--3">
+            {TOOLS.slice(0, 6).map((tool) => (
+              <Link key={tool.href} className="tool-teaser" href={tool.href}>
+                <div>
+                  <p className="tool-teaser__label">계산기</p>
+                  <h3 className="tool-teaser__title">{tool.title}</h3>
+                  <p className="tool-teaser__desc">{tool.description}</p>
+                </div>
+              </Link>
+            ))}
           </div>
         </div>
       </section>
-
       {lead ? (
         <section className="section">
           <div className="wrap">
