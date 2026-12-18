@@ -37,7 +37,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `/tools/rent-conversion`,
+      url: `${SITE.url}/tools/rent-tax-credit`,
+      lastModified: new Date("2026-12-18T14:30:00+09:00"),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${SITE.url}/tools/rent-conversion`,
       lastModified: new Date("2026-12-17T14:30:00+09:00"),
       changeFrequency: "weekly",
       priority: 0.9,

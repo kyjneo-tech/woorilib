@@ -19,6 +19,13 @@ export const metadata: Metadata = {
 
 const TOOLS = [
   {
+    href: "/tools/rent-tax-credit",
+    title: "2026 연말정산 월세 세액공제 계산기 — 공제율 15%·17%",
+    description:
+      "총급여와 월세로 세액공제액을 계산하고, 무주택·주택 요건과 연 1,000만원 한도를 함께 확인해요.",
+    tags: ["연말정산", "월세 세액공제", "무주택 세대주"],
+  },
+  {
     href: "/tools/rent-conversion",
     title: "전월세 전환율 계산기 — 전세·월세 서로 바꿔 계산",
     description:
