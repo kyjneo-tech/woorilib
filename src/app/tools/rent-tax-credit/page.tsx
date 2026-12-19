@@ -108,7 +108,7 @@ export default function RentTaxCreditToolPage() {
             <li>결과는 참고용이에요. 공제액은 내가 낼 산출세액 안에서만 적용돼요.</li>
             <li>세액공제라 월세 합계가 아니라 곱한 금액만큼 세금이 줄어요.</li>
             <li>월세는 계좌이체 영수증처럼 지급한 증빙이 있어야 해요. 현금으로 낸 월세는 증빙이 어려워요.</li>
-            <li>같은 연말정산 시즌에 <Link href="/tools/card-deduction">카드 소득공제</Link>와 <Link href="/tools/donation-deduction">기부금 세액공제</Link>도 함께 계산해 보세요.</li>
+            <li>같은 연말정산 시즌에 <Link href="/tools/card-deduction">카드 소득공제</Link>와 <Link href="/tools/donation-deduction">기부금 세액공제</Link>, <Link href="/tools/medical-expense">의료비 세액공제</Link>도 함께 계산해 보세요.</li>
           </ul>
           <h2>자주 묻는 질문</h2>
           <h3>집주인 동의가 있어야 하나요?</h3>

@@ -37,6 +37,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${SITE.url}/tools/medical-expense`,
+      lastModified: new Date("2026-12-19T14:30:00+09:00"),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
       url: `${SITE.url}/tools/rent-tax-credit`,
       lastModified: new Date("2026-12-18T14:30:00+09:00"),
       changeFrequency: "weekly",

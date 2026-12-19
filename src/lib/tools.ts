@@ -2,6 +2,13 @@ export type ToolItem = { href: string; title: string; description: string; tags:
 
 export const TOOLS: ToolItem[] = [
   {
+    href: "/tools/medical-expense",
+    title: "2026 연말정산 의료비 세액공제 계산기 — 총급여 3% 문턱·난임 30%",
+    description:
+      "총급여 3% 문턱을 빼는 순서와 일반 700만원 한도, 미숙아 20%·난임시술 30% 공제율로 의료비 세액공제액을 계산해요.",
+    tags: ["연말정산", "의료비 세액공제", "난임시술비"],
+  },
+  {
     href: "/tools/rent-tax-credit",
     title: "2026 연말정산 월세 세액공제 계산기 — 공제율 15%·17%",
     description:
