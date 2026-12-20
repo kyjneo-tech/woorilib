@@ -2,6 +2,13 @@ export type ToolItem = { href: string; title: string; description: string; tags:
 
 export const TOOLS: ToolItem[] = [
   {
+    href: "/tools/pension-tax-credit",
+    title: "2026 연말정산 연금저축·IRP 세액공제 계산기 — 한도 900만원·15%·12%",
+    description:
+      "연금저축 600만원, 합산 900만원 한도와 총급여 5,500만원 기준 공제율로 세액공제액과 지방소득세를 계산해요.",
+    tags: ["연말정산", "연금저축", "IRP"],
+  },
+  {
     href: "/tools/medical-expense",
     title: "2026 연말정산 의료비 세액공제 계산기 — 총급여 3% 문턱·난임 30%",
     description:
