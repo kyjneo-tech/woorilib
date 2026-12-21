@@ -2,6 +2,13 @@ export type ToolItem = { href: string; title: string; description: string; tags:
 
 export const TOOLS: ToolItem[] = [
   {
+    href: "/tools/education-tax-credit",
+    title: "2026 연말정산 교육비 세액공제 계산기 — 공제율 15%·초중고 300만원·대학생 900만원",
+    description:
+      "자녀·본인 교육비로 돌려받을 세금을 계산하고, 1명당 한도와 교복 50만원·체험학습 30만원 상한을 적용해요.",
+    tags: ["연말정산", "교육비 세액공제", "자녀 교육비"],
+  },
+  {
     href: "/tools/pension-tax-credit",
     title: "2026 연말정산 연금저축·IRP 세액공제 계산기 — 한도 900만원·15%·12%",
     description:
