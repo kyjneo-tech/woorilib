@@ -2,6 +2,13 @@ export type ToolItem = { href: string; title: string; description: string; tags:
 
 export const TOOLS: ToolItem[] = [
   {
+    href: "/tools/housing-fund-deduction",
+    title: "2026 연말정산 주택자금 소득공제 계산기 — 전세대출 40%·청약저축·주담대 이자 한도",
+    description:
+      "전세대출 원리금 40%와 청약저축 40%의 합산 한도 400만원, 주택담보대출 이자 600만~2,000만원 한도로 소득공제와 줄어드는 세금을 계산해요.",
+    tags: ["연말정산", "주택자금 소득공제", "전세대출"],
+  },
+  {
     href: "/tools/education-tax-credit",
     title: "2026 연말정산 교육비 세액공제 계산기 — 공제율 15%·초중고 300만원·대학생 900만원",
     description:

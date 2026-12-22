@@ -194,3 +194,5 @@ coverAlt: "2026 연말정산 놓치기 쉬운 공제 항목별 한도와 증빙 
 - 국세청, 연말정산 맞춤형 안내(주택마련저축 소득공제): https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239022&mi=40610
 - 국세청 보도자료, 연말정산 간소화 서비스 개통 안내(2026.1.14.): https://www.korea.kr/common/download.do?fileId=198328775&tblKey=GMN
 - 국세청, 연말정산간소화 서비스·일괄제공 서비스 Q&A(교복구입비 조회 범위, 2025.1.): https://hometax.speedycdn.net/dn_dir/webdown/ys/c%20%EC%9E%90%EC%A3%BC%20%EB%AC%BB%EB%8A%94%20%EC%A7%88%EB%AC%B8%EA%B3%BC%20%EB%8B%B5%EB%B3%80.pdf
+
+전세대출·청약저축·주택담보대출 이자를 한 번에 계산해 보고 싶다면 [주택자금 소득공제 계산기](/tools/housing-fund-deduction) 를 써 보세요.
