@@ -109,6 +109,7 @@ export default function SeverancePayPage() {
           <p>사유가 생긴 날부터 14일 이내에 지급해야 해요. 당사자 합의로 연장할 수는 있어요.</p>
           <h3>아르바이트나 계약직도 받을 수 있나요?</h3>
           <p>고용 형태와 상관없이 1년 이상, 주 15시간 이상 일했다면 대상이에요.</p>
+          <p>퇴직할 때 남은 연차는 <Link href="/tools/annual-leave-pay">연차수당 계산기</Link>로 따로 계산해 보세요.</p>
           <h2>근거 자료</h2>
           <ul>
             <li><a href="https://www.law.go.kr/법령/근로자퇴직급여보장법/제8조" target="_blank" rel="noopener noreferrer">근로자퇴직급여 보장법 제8조</a> — 퇴직금제도의 설정</li>

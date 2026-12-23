@@ -6,9 +6,9 @@ import { AnnualLeavePayCalculator } from "@/components/tools/AnnualLeavePayCalcu
 import { SITE } from "@/lib/site";
 
 const path = "/tools/annual-leave-pay";
-const title = "2026 연차수당 계산기 — 미사용 연차 일수로 정산액 계산";
+const title = "연차수당 계산기 2026, 미사용 연차 일수별 수당 계산법 (근로기준법)";
 const description =
-  "시급, 근속 개월 수, 사용한 연차를 넣으면 발생 연차와 미사용 연차수당을 바로 계산해요. 근로기준법 제60조·제61조 기준 계산 예시를 함께 정리했어요.";
+  "미사용 연차수당은 남은 연차 일수 × 1일 통상임금이에요. 시급·근속 개월·사용 연차를 넣으면 바로 계산하고, 근속별 표와 월급 환산법, 흔한 실수까지 정리했어요.";
 
 export const metadata: Metadata = {
   title,
@@ -73,7 +73,25 @@ export default function AnnualLeavePayPage() {
         <AnnualLeavePayCalculator />
         <AdSlot slot="inArticleTop" label="계산기 아래 광고" />
         <article className="tool-doc prose">
-          <h2>연차수당은 이렇게 계산해요</h2>
+          <h2>한 줄 답: 남은 연차 일수 × 1일 통상임금</h2>
+          <p>월급을 받는다면 시급은 월 통상임금 ÷ 209시간(주 40시간, 주휴 포함 환산)으로 어림해서 넣으면 돼요. 예를 들어 월 통상임금 250만원이면 시급은 약 11,962원, 하루 8시간이면 1일 통상임금은 약 95,694원이에요.</p>
+          <table>
+            <thead>
+              <tr><th>내 상황</th><th>먼저 확인할 것</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>퇴사를 앞두고 있어요</td><td>남은 연차가 몇 일인지, 마지막 근무일 기준으로 정산되는지 확인해요.</td></tr>
+              <tr><td>재직 중인데 연차를 못 쓰고 있어요</td><td>회사가 연차 사용 촉진을 했는지에 따라 수당 지급 여부가 달라질 수 있어요.</td></tr>
+              <tr><td>입사 1년이 안 됐어요</td><td>개근한 달마다 1일, 최대 11일까지만 생겨요.</td></tr>
+              <tr><td>회사가 1월 1일 기준으로 연차를 줘요</td><td>첫해와 퇴직 해 일수가 달라질 수 있어서 취업규칙을 같이 봐요.</td></tr>
+            </tbody>
+          </table>
+          <h2>많이 하는 실수 3가지</h2>
+          <ul>
+            <li>월급을 그대로 시급 자리에 넣어요. 시급이 아니라 월 통상임금 ÷ 209시간으로 바꿔서 넣어야 해요.</li>
+            <li>반차를 1일로 세요. 반차는 0.5일이라 사용 일수에 0.5를 더해요.</li>
+            <li>기본급만 넣어요. 정기적으로 받는 수당이 있으면 통상임금에 들어갈 수 있어서 실제 금액이 더 클 수 있어요.</li>
+          </ul>          <h2>연차수당은 이렇게 계산해요</h2>
           <ol className="tool-steps">
             <li>먼저 발생 연차를 구해요. 근속 1년 미만은 한 달 개근할 때마다 1일(최대 11일), 1년 이상은 출근율 80% 이상이면 15일이에요.</li>
             <li>3년 이상 근속하면 최초 1년을 넘는 매 2년마다 1일이 더해져요. 3년차 16일, 5년차 17일이고 최대 25일이에요.</li>
@@ -116,7 +134,7 @@ export default function AnnualLeavePayPage() {
             <li><a href="https://www.law.go.kr/법령/근로기준법/제60조" target="_blank" rel="noopener noreferrer">근로기준법 제60조</a> — 연차 유급휴가</li>
             <li><a href="https://www.law.go.kr/법령/근로기준법/제61조" target="_blank" rel="noopener noreferrer">근로기준법 제61조</a> — 연차 유급휴가의 사용 촉진</li>
             <li><a href="https://www.law.go.kr/법령/근로기준법시행령/제5조" target="_blank" rel="noopener noreferrer">근로기준법 시행령 제5조</a> — 통상임금</li>
-            <li><Link href="/tools/severance-pay">퇴직금 계산기</Link> · <Link href="/tools/weekly-holiday-pay">주휴수당 계산기</Link></li>
+            <li>함께 보면 좋은 계산기: <Link href="/tools/severance-pay">퇴직금 계산기</Link> · <Link href="/tools/weekly-holiday-pay">주휴수당 계산기</Link> · <Link href="/tools/net-pay">월급 실수령액 계산기</Link> · <Link href="/tools/unemployment-benefit">실업급여 계산기</Link></li>
           </ul>
         </article>
       </div>

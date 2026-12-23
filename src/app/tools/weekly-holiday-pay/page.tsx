@@ -109,6 +109,7 @@ export default function WeeklyHolidayPayPage() {
           <p>그 주의 소정근로일을 모두 일해야 받아요. 다만 연차휴가나 법정 휴일 등으로 쉰 날은 출근한 것으로 보는 경우가 있어요.</p>
           <h3>월급 209시간은 어떻게 나오나요?</h3>
           <p>주 40시간 근무자는 주휴 8시간을 더해 주 48시간이에요. 48 × 365 ÷ 7 ÷ 12 를 계산하면 약 208.57시간이고, 반올림해 209시간으로 써요.</p>
+          <p>퇴직할 때 남은 연차는 <Link href="/tools/annual-leave-pay">연차수당 계산기</Link>로 따로 계산해 보세요.</p>
           <h2>근거 자료</h2>
           <ul>
             <li><a href="https://www.law.go.kr/법령/근로기준법/제55조" target="_blank" rel="noopener noreferrer">근로기준법 제55조</a> — 휴일(주휴일)</li>
