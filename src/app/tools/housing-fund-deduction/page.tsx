@@ -123,7 +123,7 @@ export default function HousingFundDeductionToolPage() {
             <li>주택자금 소득공제는 특별소득공제라서, 신청하면 표준세액공제(연 13만원)는 받을 수 없어요. 다른 특별공제와 합쳐도 13만원에 못 미치면 표준세액공제가 나을 수 있어요.</li>
             <li>전세대출은 대출기관이 임대인 계좌로 직접 입금한 경우처럼 요건이 까다로워요. 간소화 서비스에서 조회되는지 먼저 확인해 보세요.</li>
             <li>세대주가 공제를 받지 않으면 요건을 갖춘 세대원이 받을 수 있는 경우가 있어요. 한 세대에서 중복으로 받지는 못해요.</li>
-            <li>같은 연말정산 시즌에 <Link href="/tools/rent-tax-credit">월세 세액공제</Link>, <Link href="/tools/medical-expense">의료비 세액공제</Link>, <Link href="/tools/education-tax-credit">교육비 세액공제</Link>, <Link href="/tools/pension-tax-credit">연금저축·IRP 세액공제</Link>, <Link href="/tools/card-deduction">카드 소득공제</Link>도 함께 계산해 보세요. 놓치기 쉬운 항목은 <Link href="/posts/year-end-tax-missed-deductions-2026">연말정산 놓친 공제 체크리스트</Link>에 정리했어요.</li>
+            <li>같은 연말정산 시즌에 <Link href="/tools/rent-tax-credit">월세 세액공제</Link>, <Link href="/tools/medical-expense">의료비 세액공제</Link>, <Link href="/tools/education-tax-credit">교육비 세액공제</Link>, <Link href="/tools/pension-tax-credit">연금저축·IRP 세액공제</Link>, <Link href="/tools/card-deduction">카드 소득공제</Link>와 <Link href="/tools/dependent-deduction">인적공제·자녀세액공제</Link>도 함께 계산해 보세요. 놓치기 쉬운 항목은 <Link href="/posts/year-end-tax-missed-deductions-2026">연말정산 놓친 공제 체크리스트</Link>에 정리했어요.</li>
           </ul>
           <h2>자주 묻는 질문</h2>
           <h3>월세 세액공제와 전세대출 소득공제를 같이 받을 수 있나요?</h3>

@@ -111,7 +111,7 @@ export default function EducationTaxCreditToolPage() {
             <li>맞벌이라면 자녀를 기본공제 대상으로 올린 쪽이 자녀 교육비 공제도 받아요. 부모님(직계존속)의 일반 교육비는 대상이 아니고, 장애인 특수교육비만 해당돼요.</li>
             <li>한 해에 고등학생에서 대학생이 되면 고등학생 때 낸 금액은 300만원까지만 치고, 대학교 교육비와 더한 뒤 900만원 한도를 적용해요. 이때는 '대학생'을 고르고 인정 금액(고등학교분 최대 300만원 + 대학교분)을 합쳐서 넣어 주세요.</li>
             <li>학자금 대출로 낸 등록금은 대출을 받은 학생이 갚는 시점에 공제돼요. 부모가 대신 갚아도 자녀 몫으로는 안 돼요.</li>
-            <li>같은 연말정산 시즌에 <Link href="/tools/medical-expense">의료비 세액공제</Link>, <Link href="/tools/pension-tax-credit">연금저축·IRP 세액공제</Link>, <Link href="/tools/rent-tax-credit">월세 세액공제</Link>, <Link href="/tools/card-deduction">카드 소득공제</Link>, <Link href="/tools/donation-deduction">기부금 세액공제</Link>도 함께 계산해 보세요. 놓치기 쉬운 항목은 <Link href="/posts/year-end-tax-missed-deductions-2026">연말정산 놓친 공제 체크리스트</Link>에 정리했어요.</li>
+            <li>같은 연말정산 시즌에 <Link href="/tools/medical-expense">의료비 세액공제</Link>, <Link href="/tools/pension-tax-credit">연금저축·IRP 세액공제</Link>, <Link href="/tools/rent-tax-credit">월세 세액공제</Link>, <Link href="/tools/card-deduction">카드 소득공제</Link>와 <Link href="/tools/dependent-deduction">인적공제·자녀세액공제</Link>, <Link href="/tools/donation-deduction">기부금 세액공제</Link>도 함께 계산해 보세요. 놓치기 쉬운 항목은 <Link href="/posts/year-end-tax-missed-deductions-2026">연말정산 놓친 공제 체크리스트</Link>에 정리했어요.</li>
           </ul>
           <h2>자주 묻는 질문</h2>
           <h3>중·고등학생 학원비도 공제되나요?</h3>

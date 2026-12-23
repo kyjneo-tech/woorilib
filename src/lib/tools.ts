@@ -2,6 +2,13 @@ export type ToolItem = { href: string; title: string; description: string; tags:
 
 export const TOOLS: ToolItem[] = [
   {
+    href: "/tools/dependent-deduction",
+    title: "2026 연말정산 인적공제·자녀세액공제 계산기 — 기본공제 150만원·추가공제·자녀 25만원",
+    description:
+      "본인·배우자·부양가족 수로 기본공제와 경로우대·장애인·한부모 추가공제, 자녀세액공제와 출산·입양 공제를 계산해 줄어드는 세금을 보여 줘요.",
+    tags: ["연말정산", "인적공제", "자녀세액공제"],
+  },
+  {
     href: "/tools/housing-fund-deduction",
     title: "2026 연말정산 주택자금 소득공제 계산기 — 전세대출 40%·청약저축·주담대 이자 한도",
     description:
