@@ -73,7 +73,7 @@ export const TOOLS: ToolItem[] = [
   },
   {
     href: "/tools/gift-tax",
-    title: "2026 증여세 계산기 — 관계별 공제와 10년 합산",
+    title: "증여세 계산기 2026, 부모·배우자 증여 공제 한도와 10년 합산 세액",
     description:
       "증여재산공제와 누진세율, 신고세액공제 3%까지 계산해요.",
     tags: ["증여세", "증여재산공제", "신고세액공제"],

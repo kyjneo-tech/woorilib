@@ -6,8 +6,8 @@ import { GiftTaxCalculator } from "@/components/tools/GiftTaxCalculator";
 import { SITE } from "@/lib/site";
 
 const path = "/tools/gift-tax";
-const title = "증여세 계산기 — 부모·배우자 증여 공제 한도와 10년 합산 세금";
-const description = "증여받은 재산과 관계(배우자·부모·자녀 등)를 넣으면 증여재산공제, 과세표준, 누진세율 적용 세액과 신고세액공제 3%까지 계산해요. 10년 합산과 혼인·출산 공제도 반영해요.";
+const title = "증여세 계산기 2026, 부모·배우자 증여 공제 한도와 10년 합산 세액";
+const description = "증여세는 (받은 재산 − 관계별 공제 한도)에 10~50% 세율을 곱해요. 부모 5,000만 원·배우자 6억 원 공제, 10년 합산, 혼인·출산 1억 공제까지 바로 계산하고 예시와 흔한 실수를 정리했어요.";
 
 export const metadata: Metadata = {
   title,
@@ -73,7 +73,26 @@ const FAQ_ITEMS = [
         <GiftTaxCalculator />
         <AdSlot slot="inArticleTop" label="계산기 아래 광고" />
         <article className="tool-doc prose">
-          <h2>계산 순서</h2>
+          <h2>한 줄 답: (받은 재산 − 관계별 공제 한도)에 세율 10~50%</h2>
+          <p>성인 자녀가 부모에게 현금 5,000만 원까지 받으면 10년 합산 기준으로 증여세가 0원이에요. 배우자에게는 6억 원까지 공제돼요. 한도를 넘은 금액부터 10%(1억 원 이하)에서 시작해 최대 50%까지 올라가요.</p>
+          <table>
+            <thead>
+              <tr><th>내 상황</th><th>먼저 확인할 것</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>부모님께 목돈을 받아요</td><td>아버지·어머니를 한 사람으로 묶어 10년간 5,000만 원(미성년은 2,000만 원)이 공제 한도예요.</td></tr>
+              <tr><td>결혼을 앞두고 있어요</td><td>혼인신고일 전후 2년 이내 직계존속 증여는 기본공제에 더해 최대 1억 원이 더 공제돼요.</td></tr>
+              <tr><td>아이가 태어났어요</td><td>출생일부터 2년 이내 증여는 같은 1억 원 공제를 쓸 수 있어요. 혼인과 합쳐 평생 1억 원이에요.</td></tr>
+              <tr><td>집 보증금·대출을 같이 받아요</td><td>빚을 넘겨받는 부담부증여는 빚을 뺀 금액으로 증여세를 계산하고, 빚 부분은 양도 문제가 따로 생길 수 있어요.</td></tr>
+              <tr><td>나눠서 여러 번 받았어요</td><td>10년 안이면 전부 합쳐서 계산해요. 이미 낸 증여세는 빼 줘요.</td></tr>
+            </tbody>
+          </table>
+          <h2>많이 하는 실수 3가지</h2>
+          <ul>
+            <li>해마다 5,000만 원씩 나눠 주면 괜찮다고 생각해요. 10년 합산이라 같은 사람에게서 받은 금액은 합쳐지고, 공제는 10년에 한 번만 써요.</li>
+            <li>증여세를 대신 내 줘요. 대신 내 준 세금도 증여로 봐서 세금이 더 붙을 수 있어요.</li>
+            <li>신고 기한을 넘겨요. 받은 달의 말일부터 3개월을 넘기면 신고세액공제 3%를 못 받고 가산세가 붙어요.</li>
+          </ul>          <h2>계산 순서</h2>
           <ol>
             <li>증여재산가액 + 10년 안 같은 사람에게 받은 재산 − 같이 넘어온 빚</li>
             <li>− 증여재산공제(관계별 한도) − 혼인·출산 공제 = 과세표준</li>
@@ -135,7 +154,7 @@ const FAQ_ITEMS = [
             <li><a href="https://www.law.go.kr/법령/상속세및증여세법/제53조" target="_blank" rel="noopener noreferrer">상속세 및 증여세법 제53조</a> — 증여재산공제</li>
             <li><a href="https://www.law.go.kr/법령/상속세및증여세법/제69조" target="_blank" rel="noopener noreferrer">상속세 및 증여세법 제69조</a> — 신고·납부 기한과 신고세액공제</li>
             <li><a href="https://www.nts.go.kr" target="_blank" rel="noopener noreferrer">국세청</a> — 홈택스 증여세 신고 안내</li>
-            <li><Link href="/tools/income-tax">종합소득세 계산기</Link> · <Link href="/tools/broker-fee">부동산 중개수수료 계산기</Link></li>
+            <li>함께 보면 좋은 계산기: <Link href="/tools/acquisition-tax">취득세 계산기</Link> · <Link href="/tools/broker-fee">부동산 중개수수료 계산기</Link> · <Link href="/tools/income-tax">종합소득세 계산기</Link></li>
           </ul>
         </article>
       </div>
