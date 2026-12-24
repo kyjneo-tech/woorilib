@@ -128,7 +128,7 @@ export default function MedicalExpenseToolPage() {
             <li>결과는 참고용이에요. 의료비·보험료·교육비 세액공제를 합친 금액이 내 산출세액보다 크면 넘는 부분은 공제되지 않아요.</li>
             <li>실손보험금은 내가 낸 병원비에서 빼고 입력해야 해요. 그대로 넣으면 공제액이 부풀려져요.</li>
             <li>부부가 각자 병원비를 냈다면 문턱이 각자의 총급여 3%로 따로 걸려요. 의료비를 한 사람에게 몰아 신청하면 문턱을 한 번만 넘기면 돼요.</li>
-            <li>같은 연말정산 시즌에 <Link href="/tools/card-deduction">카드 소득공제</Link>, <Link href="/tools/donation-deduction">기부금 세액공제</Link>, <Link href="/tools/rent-tax-credit">월세 세액공제</Link>, <Link href="/tools/pension-tax-credit">연금저축·IRP 세액공제</Link>, <Link href="/tools/education-tax-credit">교육비 세액공제</Link>도 함께 계산해 보세요.</li>
+            <li>같은 연말정산 시즌에 <Link href="/tools/card-deduction">카드 소득공제</Link>, <Link href="/tools/donation-deduction">기부금 세액공제</Link>, <Link href="/tools/rent-tax-credit">월세 세액공제</Link>, <Link href="/tools/pension-tax-credit">연금저축·IRP 세액공제</Link>, <Link href="/tools/education-tax-credit">교육비 세액공제</Link>, <Link href="/tools/insurance-premium-credit">보험료 세액공제</Link>도 함께 계산해 보세요.</li>
           </ul>
 
           <h2>자주 묻는 질문</h2>

@@ -206,3 +206,5 @@ coverAlt: "2026 연말정산 부양가족 인적공제 나이와 소득 요건 �
 [decree-107]: https://www.law.go.kr/법령/소득세법시행령/제107조
 [nts-note]: https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=5850&nttSn=1348212
 [mofe-2026]: https://mofe.go.kr/com/cmm/fms/FileDown.do?atchFileId=ATCH_000000000032335&fileSn=6
+
+가족 보험료도 피보험자가 기본공제 대상자여야 공제돼요. 올해 낸 보험료로 얼마가 줄어드는지는 [보험료 세액공제 계산기](/tools/insurance-premium-credit)에서 계산해 보세요.

@@ -2,6 +2,13 @@ export type ToolItem = { href: string; title: string; description: string; tags:
 
 export const TOOLS: ToolItem[] = [
   {
+    href: "/tools/insurance-premium-credit",
+    title: "2026 연말정산 보험료 세액공제 계산기 — 보장성보험 연 100만원 12%·장애인전용 15%",
+    description:
+      "올해 낸 보장성보험료와 장애인전용 보장성보험료로 세액공제와 지방소득세, 한도까지 남은 금액을 계산해 줘요.",
+    tags: ["연말정산", "보험료", "세액공제"],
+  },
+  {
     href: "/tools/dependent-deduction",
     title: "2026 연말정산 인적공제·자녀세액공제 계산기 — 기본공제 150만원·추가공제·자녀 25만원",
     description:

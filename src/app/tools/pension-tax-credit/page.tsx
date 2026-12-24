@@ -110,7 +110,7 @@ export default function PensionTaxCreditToolPage() {
             <li>결과는 참고용이에요. 공제액은 내가 낼 산출세액 안에서만 적용돼요. 다른 세액공제가 많으면 연금계좌 공제를 다 못 받을 수 있어요.</li>
             <li>2026년 몫은 12월 31일까지 계좌에 들어간 금액이에요. 마지막 날 이체가 그날 처리되는지는 금융회사에 확인하세요.</li>
             <li>공제받은 돈을 연금이 아닌 방식으로 꺼내면 기타소득세 16.5%가 붙어요. 노후 자금으로 묶어 둘 수 있는 만큼만 넣으세요.</li>
-            <li>같은 연말정산 시즌에 <Link href="/tools/medical-expense">의료비 세액공제</Link>, <Link href="/tools/education-tax-credit">교육비 세액공제</Link>, <Link href="/tools/rent-tax-credit">월세 세액공제</Link>, <Link href="/tools/card-deduction">카드 소득공제</Link>, <Link href="/tools/donation-deduction">기부금 세액공제</Link>도 함께 계산해 보세요.</li>
+            <li>같은 연말정산 시즌에 <Link href="/tools/medical-expense">의료비 세액공제</Link>, <Link href="/tools/education-tax-credit">교육비 세액공제</Link>, <Link href="/tools/rent-tax-credit">월세 세액공제</Link>, <Link href="/tools/card-deduction">카드 소득공제</Link>, <Link href="/tools/donation-deduction">기부금 세액공제</Link>, <Link href="/tools/insurance-premium-credit">보험료 세액공제</Link>도 함께 계산해 보세요.</li>
           </ul>
           <h2>자주 묻는 질문</h2>
           <h3>연금저축에 900만원을 다 넣으면 900만원이 공제되나요?</h3>
