@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE } from "@/lib/site";
 import { getAllPosts } from "@/lib/posts";
+import { TOOLS } from "@/lib/tools";
 
 export const metadata: Metadata = {
   title: "소개 — 무엇을, 어떤 기준으로 쓰는지",
@@ -84,6 +85,43 @@ export default function AboutPage() {
           <a href="/feed.xml">RSS</a>로 구독할 수 있습니다.
         </p>
 
+        <h2>계산기는 이렇게 만들고 확인합니다</h2>
+        <p>
+          계산기 {TOOLS.length}개는 모두 입력값을 서버로 보내지 않고 브라우저 안에서만 계산합니다.
+          각 계산기는 다음 순서로 만듭니다.
+        </p>
+        <ol>
+          <li>소득세법·조세특례제한법 등 법령 조문과 국세청·공단 안내에서 공제율, 한도, 요건을 확인합니다.</li>
+          <li>페이지 안의 계산 예시를 계산기와 같은 식으로 다시 돌려 숫자가 맞는지 확인합니다.</li>
+          <li>원문으로 확인하지 못한 숫자는 넣지 않고, 확인이 필요하다고 안내 문구로 남깁니다.</li>
+          <li>법이 바뀌었을 수 있는 항목은 신고 전에 국세청 안내를 다시 보라고 적습니다.</li>
+        </ol>
+        <p>
+          계산 결과는 어림값입니다. 산출세액 한도, 다른 공제와의 합산 한도처럼 개인 사정에 따라
+          달라지는 부분은 계산기에 넣지 못한 경우 페이지에 따로 적어 둡니다.
+        </p>
+        <p>현재 제공하는 계산기:</p>
+        <ul>
+          {TOOLS.map((tool) => (
+            <li key={tool.href}>
+              <Link href={tool.href}>{tool.title.split(" — ")[0]}</Link>
+            </li>
+          ))}
+        </ul>
+
+        <h2>정정 이력</h2>
+        <ul>
+          <li>
+            2026-12: 취득세 계산기에서 비조정지역 3주택 세율 항목이 잘못 들어가 있던 것을 법령 기준으로
+            바로잡았습니다.
+          </li>
+          <li>
+            2026-12: 글 속 물결표(~)가 취소선으로 잘못 표시되던 문제를 고쳤습니다.
+          </li>
+        </ul>
+        <p>
+          잘못된 숫자를 발견하면 아래 이메일로 알려 주세요. 확인 후 고치고 이 목록에 남깁니다.
+        </p>
         <h2>주의해 주세요</h2>
         <p>
           이 사이트의 글은 일반적인 정보 제공을 목적으로 합니다. 개인의 소득·가입 이력·건강 상태에
