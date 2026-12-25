@@ -2,6 +2,13 @@ export type ToolItem = { href: string; title: string; description: string; tags:
 
 export const TOOLS: ToolItem[] = [
   {
+    href: "/tools/sme-employee-tax-reduction",
+    title: "2026 중소기업 취업자 소득세 감면 계산기 — 청년 90%·연 200만원 한도·감면 종료월",
+    description:
+      "중소기업 취업 청년 90%(5년), 60세 이상·장애인·경력단절근로자 70%(3년)의 소득세 감면액을 연 200만원 한도로 계산하고 병역 차감 나이와 감면 종료월을 알려 줘요.",
+    tags: ["연말정산", "중소기업 취업자 감면", "청년 소득세 감면"],
+  },
+  {
     href: "/tools/insurance-premium-credit",
     title: "2026 연말정산 보험료 세액공제 계산기 — 보장성보험 연 100만원 12%·장애인전용 15%",
     description:

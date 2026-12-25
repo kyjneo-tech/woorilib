@@ -115,7 +115,7 @@ export default function DependentDeductionToolPage() {
             <li>자녀세액공제와 출산·입양 세액공제는 서로 따로 계산해서 둘 다 받을 수 있어요. 국세청 안내의 사례에서도 한 가족이 둘을 함께 받아요.</li>
             <li>부부가 같은 자녀를 중복으로 올리면 안 돼요. 맞벌이는 자녀를 한쪽에 올리면 그 자녀의 자녀세액공제도 그쪽에서 받아요. 소득이 높은 쪽이 세율이 높아 소득공제 효과는 크지만, 카드 공제 문턱 등 다른 항목도 함께 따져 봐요.</li>
             <li>가족 한 명이 소득 요건을 넘으면 그 사람의 기본공제뿐 아니라 그 몫의 카드 사용액, 보험료, 교육비, 기부금 공제도 같이 빠져요.</li>
-            <li>같은 시즌에 <Link href="/tools/education-tax-credit">교육비 세액공제</Link>, <Link href="/tools/medical-expense">의료비 세액공제</Link>, <Link href="/tools/card-deduction">카드 소득공제</Link>, <Link href="/tools/pension-tax-credit">연금저축·IRP 세액공제</Link>, <Link href="/tools/housing-fund-deduction">주택자금 소득공제</Link>, <Link href="/tools/insurance-premium-credit">보험료 세액공제</Link>도 함께 계산해 보세요. 놓치기 쉬운 항목은 <Link href="/posts/year-end-tax-missed-deductions-2026">연말정산 놓친 공제 체크리스트</Link>에 정리했어요.</li>
+            <li>같은 시즌에 <Link href="/tools/education-tax-credit">교육비 세액공제</Link>, <Link href="/tools/medical-expense">의료비 세액공제</Link>, <Link href="/tools/card-deduction">카드 소득공제</Link>, <Link href="/tools/pension-tax-credit">연금저축·IRP 세액공제</Link>, <Link href="/tools/housing-fund-deduction">주택자금 소득공제</Link>, <Link href="/tools/insurance-premium-credit">보험료 세액공제</Link>, <Link href="/tools/sme-employee-tax-reduction">중소기업 취업자 소득세 감면</Link>도 함께 계산해 보세요. 놓치기 쉬운 항목은 <Link href="/posts/year-end-tax-missed-deductions-2026">연말정산 놓친 공제 체크리스트</Link>에 정리했어요.</li>
           </ul>
           <h2>자주 묻는 질문</h2>
           <h3>자녀가 9세 미만이면 공제가 하나도 없나요?</h3>

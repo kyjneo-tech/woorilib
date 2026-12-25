@@ -117,6 +117,7 @@ export default function IncomeTaxPage() {
             <li>지방소득세는 결정세액의 10%이고, 이미 낸 지방소득세와 별도로 정산해요.</li>
             <li>신고 기간은 보통 다음 해 5월 1일~5월 31일이에요. 정확한 일정은 국세청 공지를 확인해요.</li>
           </ul>
+          <p>중소기업에 다니는 청년·60세 이상·장애인이라면 <Link href="/tools/sme-employee-tax-reduction">중소기업 취업자 소득세 감면 계산기</Link>로 세금을 90%·70%까지 줄일 수 있는지 확인해 보세요.</p>
           <h2>자주 묻는 질문</h2>
           {FAQ_ITEMS.map(([q, a]) => (
             <div key={q}>
