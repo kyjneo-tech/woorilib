@@ -6,8 +6,8 @@ import { AcquisitionTaxCalculator } from "@/components/tools/AcquisitionTaxCalcu
 import { SITE } from "@/lib/site";
 
 const path = "/tools/acquisition-tax";
-const title = "취득세 계산기 — 주택 매매가로 취득세·지방교육세·농특세 계산";
-const description = "주택 취득가액, 보유 주택 수, 전용면적을 넣으면 취득세, 지방교육세, 농어촌특별세 합계를 계산해요. 6억·9억 구간 세율과 다주택 중과도 반영해요.";
+const title = "취득세 계산기 2026, 주택 매매가별 취득세율·지방교육세·농특세 합계";
+const description = "1주택자가 6억 원 이하 집을 사면 취득세 1%에 지방교육세 0.1%, 합쳐 1.1%예요. 6억·9억 구간 세율, 85㎡ 초과 농특세, 다주택 중과까지 매매가를 넣어 바로 계산하고 예시와 흔한 실수를 정리했어요.";
 
 export const metadata: Metadata = {
   title,
@@ -73,6 +73,26 @@ const FAQ_ITEMS = [
         <AcquisitionTaxCalculator />
         <AdSlot slot="inArticleTop" label="계산기 아래 광고" />
         <article className="tool-doc prose">
+          <h2>한 줄 답: 1주택자는 6억 이하 1.1%, 9억 초과 3.3%(85㎡ 초과면 +0.2%)</h2>
+          <p>취득세에 지방교육세(취득세율의 10%)가 붙어서 실제로 내는 비율은 취득세율보다 조금 커요. 85㎡를 넘는 집은 농어촌특별세 0.2%가 더 붙어요. 아래 표는 이 페이지의 계산 방식 그대로 합친 비율이에요.</p>
+          <table>
+            <thead>
+              <tr><th>내 상황 (1주택자)</th><th>실제로 내는 비율</th><th>예시</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>6억 원 이하, 85㎡ 이하</td><td>1.1%</td><td>5억 원이면 550만 원</td></tr>
+              <tr><td>6억 원 이하, 85㎡ 초과</td><td>1.3%</td><td>5억 원이면 650만 원</td></tr>
+              <tr><td>9억 원 초과, 85㎡ 이하</td><td>3.3%</td><td>10억 원이면 3,300만 원</td></tr>
+              <tr><td>9억 원 초과, 85㎡ 초과</td><td>3.5%</td><td>10억 원이면 3,500만 원</td></tr>
+              <tr><td>6억 초과 9억 이하</td><td>구간 세율 1~3%에 0.1~0.3%p 더</td><td>아래 예시 2 참고</td></tr>
+            </tbody>
+          </table>
+          <h2>많이 하는 실수 3가지</h2>
+          <ul>
+            <li>취득세만 계산해요. 지방교육세와 농어촌특별세까지 더해야 실제 납부액이 나와요.</li>
+            <li>6억~9억 집을 2%로 어림해요. 가격에 따라 1~3% 사이에서 달라져서 매매가를 정확히 넣어야 해요.</li>
+            <li>신고 기한을 놓쳐요. 취득일부터 60일 안에 신고·납부하지 않으면 가산세가 붙어요.</li>
+          </ul>
           <h2>계산 순서</h2>
           <ol>
             <li>보유 주택 수와 취득가액으로 취득세율을 정해요.</li>
@@ -122,7 +142,7 @@ const FAQ_ITEMS = [
             <li><a href="https://www.law.go.kr/법령/지방세법/제11조" target="_blank" rel="noopener noreferrer">지방세법 제11조</a> — 부동산 취득세 세율</li>
             <li><a href="https://www.law.go.kr/법령/지방세법/제13조의2" target="_blank" rel="noopener noreferrer">지방세법 제13조의2</a> — 다주택자·법인 중과</li>
             <li><a href="https://www.wetax.go.kr" target="_blank" rel="noopener noreferrer">위택스</a> — 지방세 신고·납부</li>
-            <li><Link href="/tools/gift-tax">증여세 계산기</Link> · <Link href="/tools/broker-fee">부동산 중개수수료 계산기</Link> · <Link href="/tools/acquisition-tax">취득세 계산기</Link></li>
+            <li>함께 보면 좋은 계산기: <Link href="/tools/broker-fee">부동산 중개수수료 계산기</Link> · <Link href="/tools/gift-tax">증여세 계산기</Link> · <Link href="/tools/income-tax">종합소득세 계산기</Link></li>
           </ul>
         </article>
       </div>

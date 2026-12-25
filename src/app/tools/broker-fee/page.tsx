@@ -135,7 +135,7 @@ const FAQ_ITEMS = [
           <ul>
             <li><a href="https://www.law.go.kr/법령/공인중개사법/제32조" target="_blank" rel="noopener noreferrer">공인중개사법 제32조</a> — 중개보수</li>
             <li><a href="https://www.law.go.kr/법령/공인중개사법시행규칙/제20조" target="_blank" rel="noopener noreferrer">공인중개사법 시행규칙 제20조</a> — 중개보수 및 실비의 한도</li>
-            <li><Link href="/tools/gift-tax">증여세 계산기</Link> · <Link href="/tools/vat">부가가치세 계산기</Link> · <Link href="/tools/net-pay">월급 실수령액 계산기</Link></li>
+            <li><Link href="/tools/acquisition-tax">취득세 계산기</Link> · <Link href="/tools/gift-tax">증여세 계산기</Link> · <Link href="/tools/vat">부가가치세 계산기</Link> · <Link href="/tools/net-pay">월급 실수령액 계산기</Link></li>
           </ul>
         </article>
       </div>

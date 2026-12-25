@@ -73,7 +73,7 @@ export const TOOLS: ToolItem[] = [
   },
   {
     href: "/tools/acquisition-tax",
-    title: "2026 취득세 계산기 — 주택 매매가·주택 수로 계산",
+    title: "취득세 계산기 2026, 주택 매매가별 취득세율·지방교육세·농특세 합계",
     description:
       "주택 취득가액, 보유 주택 수, 면적으로 취득세·지방교육세·농어촌특별세를 계산해요.",
     tags: ["취득세", "부동산", "다주택 중과"],
