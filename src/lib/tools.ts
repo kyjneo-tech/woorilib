@@ -2,6 +2,13 @@ export type ToolItem = { href: string; title: string; description: string; tags:
 
 export const TOOLS: ToolItem[] = [
   {
+    href: "/tools/earned-income-deduction",
+    title: "2026 근로소득공제 계산기 — 총급여 구간별 공제액·근로소득금액·한도 2,000만원",
+    description:
+      "연간 급여와 비과세 소득으로 총급여액, 구간별 근로소득공제, 근로소득금액을 계산하고 공제 한도 2,000만원에 닿는 급여도 알려 줘요.",
+    tags: ["연말정산", "근로소득공제", "근로소득금액"],
+  },
+  {
     href: "/tools/sme-employee-tax-reduction",
     title: "2026 중소기업 취업자 소득세 감면 계산기 — 청년 90%·연 200만원 한도·감면 종료월",
     description:

@@ -37,6 +37,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${SITE.url}/tools/earned-income-deduction`,
+      lastModified: new Date("2026-12-26T14:30:00+09:00"),
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
       url: `${SITE.url}/tools/sme-employee-tax-reduction`,
       lastModified: new Date("2026-12-25T14:30:00+09:00"),
       changeFrequency: "weekly",
