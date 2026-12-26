@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const category = CATEGORIES[slug];
 
   return {
-    title: `${category.label} — ${category.description.slice(0, 40)}`,
+    title: category.metaTitle ?? `${category.label} — ${category.description.slice(0, 40)}`,
     description: category.description,
     alternates: { canonical: `/category/${category.slug}` },
     openGraph: {
@@ -117,6 +117,18 @@ export default async function CategoryPage({ params }: PageProps) {
           ) : (
             <p style={{ color: "var(--muted)" }}>아직 이 주제에 등록된 글이 없습니다.</p>
           )}
+          {category.guide ? (
+            <div style={{ marginTop: 32 }}>
+              <h2>{category.guide.heading}</h2>
+              <ul style={{ paddingLeft: 20, lineHeight: 1.8 }}>
+                {category.guide.items.map((item) => (
+                  <li key={item.href}>
+                    <Link href={item.href}>{item.label}</Link> - {item.text}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
           {rest.length === 0 && lead ? <AdSlot slot="homeBottom" label="광고" /> : null}
         </div>
       </section>
@@ -125,3 +137,4 @@ export default async function CategoryPage({ params }: PageProps) {
     </>
   );
 }
+
