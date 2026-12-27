@@ -6,9 +6,9 @@ import { FreelanceCalculator } from "@/components/tools/FreelanceCalculator";
 import { SITE } from "@/lib/site";
 
 const path = "/tools/freelancer-3-3";
-const title = "프리랜서 3.3% 계산기 — 세전·실수령액 양방향 계산";
+const title = "프리랜서 3.3% 계산기 2026, 세전·실수령액 계산과 5월 환급 흐름";
 const description =
-  "프리랜서 사업소득 3.3% 원천징수를 세전 금액 또는 받고 싶은 실수령액으로 바로 계산해요. 소득세 3%와 지방소득세 0.3%를 나눠 보여 주고, 5월 종합소득세 정산 흐름도 정리했어요.";
+  "프리랜서 3.3% 떼면 실수령액이 얼마인지, 받고 싶은 금액이면 세전이 얼마인지 바로 계산해요. 소득세 3%와 지방소득세 0.3%를 나눠 보여 주고, 5월 종합소득세 정산 흐름도 정리했어요.";
 
 export const metadata: Metadata = {
   title,
@@ -75,6 +75,21 @@ export default function FreelancerPage() {
         <FreelanceCalculator />
         <AdSlot slot="inArticleTop" label="계산기 아래 광고" />
         <article className="tool-doc prose">
+          <p>
+            <strong>한 줄 답:</strong> 세전 100만 원이면 소득세 30,000원과 지방소득세 3,000원을 떼고 967,000원이 입금돼요. 이 3.3%는 미리 낸 세금이라 5월 종합소득세 신고에서 다시 정산해요.
+          </p>
+          <h2>상황별로 먼저 확인할 것</h2>
+          <table>
+            <thead>
+              <tr><th>내 상황</th><th>먼저 볼 것</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>세전 금액을 알고 실수령액이 궁금해요</td><td>위 계산기의 세전 모드</td></tr>
+              <tr><td>통장에 받고 싶은 금액이 정해져 있어요</td><td>위 계산기의 역산 모드</td></tr>
+              <tr><td>5월에 환급이 될지 궁금해요</td><td><Link href="/tools/income-tax">종합소득세 계산기</Link></td></tr>
+              <tr><td>직장 월급도 함께 받고 있어요</td><td><Link href="/tools/net-pay">월급 실수령액 계산기</Link></td></tr>
+            </tbody>
+          </table>
           <h2>3.3%는 이렇게 계산해요</h2>
           <ol className="tool-steps">
             <li>세전 금액의 3%가 소득세예요. 원 단위 미만은 버려요.</li>
@@ -104,6 +119,12 @@ export default function FreelancerPage() {
             <li>세금을 뗄 때 쓰는 비율은 업종에 따라 달라요. 일부 인적용역과 봉사료 등은 비율이 다를 수 있어요.</li>
             <li>연간 합계는 같은 금액을 반복해서 받는다고 가정한 단순 곱셈이에요.</li>
           </ul>
+          <h2>많이 하는 실수 3가지</h2>
+          <ol className="tool-steps">
+            <li>3.3%를 최종 세금으로 착각해요. 실제로는 미리 낸 금액이라 종합소득세 신고 결과에 따라 환급이나 추가 납부가 생겨요.</li>
+            <li>실수령액에 0.033을 곱해 세전을 구해요. 세금은 세전 금액 기준이라 실수령액 ÷ 0.967로 구해야 맞아요.</li>
+            <li>5월 신고를 건너뛰어요. 신고하지 않으면 미리 낸 세금과 실제 세금의 차이를 정리할 기회가 없어요.</li>
+          </ol>
           <h2>자주 묻는 질문</h2>
           {FAQ_ITEMS.map(([q, a]) => (
             <div key={q}>

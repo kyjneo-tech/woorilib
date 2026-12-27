@@ -107,6 +107,7 @@ export default function NetPayPage() {
           </ul>
           <p>사업주 몫까지 포함한 보험료와 7월 전후 상한 비교는 <Link href="/tools/social-insurance">4대보험 계산기</Link>에서 볼 수 있어요.</p>
           <p>중소기업에 다니는 청년·60세 이상·장애인이라면 <Link href="/tools/sme-employee-tax-reduction">중소기업 취업자 소득세 감면 계산기</Link>로 세금을 90%·70%까지 줄일 수 있는지 확인해 보세요.</p>
+          <p>월급이 아니라 프리랜서로 3.3%를 떼고 받는다면 <Link href="/tools/freelancer-3-3">프리랜서 3.3% 계산기</Link>로 세전·실수령액을 계산해 보세요.</p>
           <p>총급여액에서 근로소득공제가 얼마나 빠지는지는 <Link href="/tools/earned-income-deduction">근로소득공제 계산기</Link>에서 구간별로 확인해 보세요.</p>
           <h2>자주 묻는 질문</h2>
           <h3>4대보험 요율은 얼마인가요?</h3>
