@@ -109,6 +109,7 @@ export default function HealthInsurancePage() {
             <li>피부양자 등록 조건, 지역가입자, 휴직·육아휴직 보험료 경감은 계산에 넣지 않았어요.</li>
             <li>요율은 매년 바뀌어서 급여명세서와 국민건강보험공단 안내를 꼭 확인해요.</li>
           </ul>
+          <p>사업주 몫과 고용·국민연금까지 한 번에 보려면 <Link href="/tools/social-insurance">4대보험 계산기</Link>를 써 보세요.</p>
           <h2>자주 묻는 질문</h2>
           {FAQ_ITEMS.map(([q, a]) => (
             <div key={q}>

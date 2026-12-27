@@ -1,6 +1,6 @@
 export const RATES = { pension: 0.0475, health: 0.03595, ltc: 0.1314, employ: 0.009 };
-export const PENSION_MIN = 400_000;
-export const PENSION_MAX = 6_370_000;
+export const PENSION_MIN = 410_000;
+export const PENSION_MAX = 6_590_000;
 
 export function earnedIncomeDeduction(s: number) {
   let d: number;

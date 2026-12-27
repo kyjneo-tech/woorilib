@@ -128,6 +128,7 @@ export default function EarnedIncomeDeductionToolPage() {
             <li>근로소득금액은 기부금 공제 한도를 정할 때도 쓰여요. <Link href="/tools/donation-deduction">기부금 공제 계산기</Link>에서 한도를 확인해요.</li>
             <li>총급여액이 신용카드 최소 사용액(25%)과 월세 세액공제 요건에도 쓰여요. <Link href="/tools/card-deduction">신용카드 소득공제 계산기</Link>와 <Link href="/tools/rent-tax-credit">월세 세액공제 계산기</Link>도 봐 주세요.</li>
             <li>가족을 올려 인적공제를 받는 방법은 <Link href="/tools/dependent-deduction">인적공제 계산기</Link>에 정리했어요. 놓친 공제는 <Link href="/posts/year-end-tax-missed-deductions-2026">연말정산 놓친 공제 체크리스트</Link>에서 확인해요.</li>
+            <li>월급에서 빠지는 국민연금·건강보험 등은 <Link href="/tools/social-insurance">4대보험 계산기</Link>에서 근로자·사업주 몫으로 나눠 볼 수 있어요.</li>
             <li>중소기업에 다니는 청년이라면 <Link href="/tools/sme-employee-tax-reduction">중소기업 취업자 소득세 감면 계산기</Link>로 감면까지 확인해 보세요.</li>
             <li>2026년 12월 22일 개정된 소득세법(2027년 1월 1일 시행)에서도 제47조 공제 구간과 한도는 그대로예요.</li>
           </ul>

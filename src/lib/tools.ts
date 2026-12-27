@@ -2,6 +2,13 @@ export type ToolItem = { href: string; title: string; description: string; tags:
 
 export const TOOLS: ToolItem[] = [
   {
+    href: "/tools/social-insurance",
+    title: "2026 4대보험 계산기 — 근로자·사업주 부담액, 국민연금 상한 659만원 반영",
+    description:
+      "월급으로 국민연금·건강보험·장기요양·고용보험을 근로자와 사업주 몫으로 나눠 계산하고, 7월에 바뀐 기준소득월액 상한도 반영해요.",
+    tags: ["4대보험", "국민연금", "건강보험"],
+  },
+  {
     href: "/tools/earned-income-deduction",
     title: "2026 근로소득공제 계산기 — 총급여 구간별 공제액·근로소득금액·한도 2,000만원",
     description:
