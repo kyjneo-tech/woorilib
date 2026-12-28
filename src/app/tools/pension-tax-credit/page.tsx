@@ -112,6 +112,7 @@ export default function PensionTaxCreditToolPage() {
             <li>공제받은 돈을 연금이 아닌 방식으로 꺼내면 기타소득세 16.5%가 붙어요. 노후 자금으로 묶어 둘 수 있는 만큼만 넣으세요.</li>
             <li>같은 연말정산 시즌에 <Link href="/tools/medical-expense">의료비 세액공제</Link>, <Link href="/tools/education-tax-credit">교육비 세액공제</Link>, <Link href="/tools/rent-tax-credit">월세 세액공제</Link>, <Link href="/tools/card-deduction">카드 소득공제</Link>, <Link href="/tools/donation-deduction">기부금 세액공제</Link>, <Link href="/tools/insurance-premium-credit">보험료 세액공제</Link>도 함께 계산해 보세요.</li>
           </ul>
+          <p>퇴직금에 붙는 세금은 <Link href="/tools/retirement-income-tax">퇴직소득세 계산기</Link>로 단계별로 계산해 보세요.</p>
           <h2>자주 묻는 질문</h2>
           <h3>연금저축에 900만원을 다 넣으면 900만원이 공제되나요?</h3>
           <p>아니에요. 연금저축은 600만원까지만 인정돼요. 900만원을 채우려면 연금저축 600만원에 IRP를 300만원 더 넣거나, IRP에만 넣는 식으로 나눠야 해요.</p>

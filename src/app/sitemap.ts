@@ -37,6 +37,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${SITE.url}/tools/retirement-income-tax`,
+      lastModified: new Date("2026-12-28T14:30:00+09:00"),
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
       url: `${SITE.url}/tools/social-insurance`,
       lastModified: new Date("2026-12-27T14:30:00+09:00"),
       changeFrequency: "weekly",

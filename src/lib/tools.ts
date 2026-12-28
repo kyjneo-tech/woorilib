@@ -2,6 +2,13 @@ export type ToolItem = { href: string; title: string; description: string; tags:
 
 export const TOOLS: ToolItem[] = [
   {
+    href: "/tools/retirement-income-tax",
+    title: "2026 퇴직소득세 계산기 — 퇴직금 세금, 근속연수공제·환산급여공제 단계별 계산",
+    description:
+      "퇴직급여와 입사일·퇴직일로 근속연수공제, 환산급여, 과세표준, 퇴직소득세와 지방소득세를 단계별로 계산해요.",
+    tags: ["퇴직금", "퇴직소득세", "근속연수공제"],
+  },
+  {
     href: "/tools/social-insurance",
     title: "2026 4대보험 계산기 — 근로자·사업주 부담액, 국민연금 상한 659만원 반영",
     description:
