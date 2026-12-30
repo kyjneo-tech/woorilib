@@ -7,9 +7,9 @@ import { ExclusionChecklist } from "@/components/tools/ExclusionChecklist";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "2026 연말정산 카드 소득공제 계산기 — 자녀 수 한도·추가공제까지",
+  title: "카드 소득공제 계산기 2026, 연말정산 공제액·자녀 수 한도·절세액",
   description:
-    "총급여 25% 문턱, 2026년 개정 자녀 수별 기본한도(300·350·400만원), 전통시장·대중교통·문화체육 추가공제까지 계산합니다. 남은 12월에 어느 카드로 얼마를 써야 유리한지, 맞벌이 부부의 몰아주기 비교까지 한 화면에서 확인하세요.",
+    "카드 소득공제 계산기. 총급여 25% 문턱, 2026년 개정 자녀 수별 기본한도(300·350·400만원), 전통시장·대중교통·문화체육 추가공제까지 계산합니다. 남은 12월에 어느 카드로 얼마를 써야 유리한지, 맞벌이 부부의 몰아주기 비교까지 한 화면에서 확인하세요.",
   keywords: [
     "카드 소득공제 계산기",
     "2026 연말정산",
@@ -162,6 +162,40 @@ export default function CardDeductionToolPage() {
         <AdSlot slot="inArticleTop" label="계산기 아래 광고" />
 
         <article className="tool-doc prose">
+          <p>
+            <strong>한 줄 답:</strong> 총급여 5,000만원, 자녀 2명, 신용카드만 3,500만원을 썼다면
+            문턱 1,250만원을 뺀 2,250만원의 15%인 337만 5,000원이 공제됩니다. 기본한도 400만원
+            안이라 전부 인정되고, 15% 구간이면 실제 세금은 지방소득세까지 약 55만 7,000원 줄어듭니다.
+          </p>
+          <div className="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">내 상황</th>
+                  <th scope="col">먼저 볼 것</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">총급여 25%를 못 넘겼어요</th>
+                  <td>공제는 0원입니다. 남은 기간에 쓸 돈을 체크카드·현금영수증으로 돌리는 건 문턱을 넘긴 뒤에 의미가 있어요.</td>
+                </tr>
+                <tr>
+                  <th scope="row">기본한도에 거의 찼어요</th>
+                  <td>전통시장·대중교통·문화체육 사용분이 있는지 보세요. 추가공제 대상입니다.</td>
+                </tr>
+                <tr>
+                  <th scope="row">자녀가 있어요</th>
+                  <td>2026년 사용분부터 기본한도가 올랐습니다. 부양가족 등록 상태를 먼저 확인하세요.</td>
+                </tr>
+                <tr>
+                  <th scope="row">맞벌이예요</th>
+                  <td>카드 사용액은 합칠 수 없고 각자 신고합니다. 비교 탭으로 어느 쪽 카드가 유리한지 보세요.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
           <h2 id="how">이 계산기는 무엇을 계산하나요</h2>
           <p>
             신용카드 등 소득공제는 &lsquo;얼마를 썼는지&rsquo;가 아니라 <strong>총급여의 25%를 넘긴
@@ -352,6 +386,28 @@ export default function CardDeductionToolPage() {
             근로소득공제만 반영하고 기본공제는 본인·배우자·자녀로 가정하며, 국민연금 4.5%와 건강보험 등
             3.8%를 소득공제로 넣습니다. 주택자금·연금저축·의료비·기부금 공제는 넣지 않습니다. 실제
             과세표준이 다르면 계산기에서 구간을 직접 고르는 편이 정확합니다.
+          </p>
+
+          <h2 id="mistakes">많이 하는 실수 3가지</h2>
+          <ol>
+            <li>
+              <strong>공제액을 환급액으로 착각합니다.</strong> 카드 공제는 소득공제라서 공제액에 한계세율을
+              곱한 만큼만 세금이 줄어듭니다.
+            </li>
+            <li>
+              <strong>문턱 아래에서 체크카드로 바꿉니다.</strong> 총급여 25%를 넘기기 전에는 어떤
+              결제수단이든 공제가 0원입니다.
+            </li>
+            <li>
+              <strong>관리비·공과금까지 사용액에 넣습니다.</strong> 명세서에는 찍혀도 공제 대상이 아닌
+              지출은 위 체크리스트로 먼저 빼세요.
+            </li>
+          </ol>
+          <p>
+            다른 공제와 함께 볼 때는{" "}
+            <Link href="/tools/medical-expense">의료비 세액공제 계산기</Link>,{" "}
+            <Link href="/tools/donation-deduction">기부금 세액공제 계산기</Link>,{" "}
+            <Link href="/tools/income-tax">종합소득세 계산기</Link>도 같이 확인해 보세요.
           </p>
 
           <h2 id="faq">자주 묻는 질문</h2>
