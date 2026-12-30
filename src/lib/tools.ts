@@ -2,6 +2,13 @@ export type ToolItem = { href: string; title: string; description: string; tags:
 
 export const TOOLS: ToolItem[] = [
   {
+    href: "/tools/capital-gains-tax",
+    title: "2026 양도소득세 계산기 — 부동산 양도세, 장기보유특별공제·1세대 1주택 12억 비과세 반영",
+    description:
+      "양도가액·취득가액과 보유기간으로 장기보유특별공제, 과세표준, 양도소득세와 지방소득세를 단계별로 계산해요.",
+    tags: ["양도소득세", "부동산", "장기보유특별공제"],
+  },
+  {
     href: "/tools/retirement-income-tax",
     title: "2026 퇴직소득세 계산기 — 퇴직금 세금, 근속연수공제·환산급여공제 단계별 계산",
     description:

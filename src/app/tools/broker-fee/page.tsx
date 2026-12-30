@@ -137,6 +137,7 @@ const FAQ_ITEMS = [
             <li><a href="https://www.law.go.kr/법령/공인중개사법시행규칙/제20조" target="_blank" rel="noopener noreferrer">공인중개사법 시행규칙 제20조</a> — 중개보수 및 실비의 한도</li>
             <li><Link href="/tools/acquisition-tax">취득세 계산기</Link> · <Link href="/tools/gift-tax">증여세 계산기</Link> · <Link href="/tools/vat">부가가치세 계산기</Link> · <Link href="/tools/net-pay">월급 실수령액 계산기</Link></li>
           </ul>
+                  <p>부동산을 팔 계획이라면 <Link href="/tools/capital-gains-tax">양도소득세 계산기</Link>에서 양도차익과 세금을 단계별로 어림해 볼 수 있어요.</p>
         </article>
       </div>
       <JsonLd data={[breadcrumbLd, appLd, faqLd]} />

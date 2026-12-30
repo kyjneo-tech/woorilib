@@ -133,6 +133,7 @@ export default function IncomeTaxPage() {
             <li><a href="https://www.nts.go.kr" target="_blank" rel="noopener noreferrer">국세청</a> — 홈택스 신고 안내</li>
             <li><Link href="/tools/freelancer-3-3">프리랜서 3.3% 계산기</Link> · <Link href="/tools/net-pay">월급 실수령액 계산기</Link></li>
           </ul>
+                  <p>부동산을 팔 계획이라면 <Link href="/tools/capital-gains-tax">양도소득세 계산기</Link>에서 양도차익과 세금을 단계별로 어림해 볼 수 있어요.</p>
         </article>
       </div>
       <JsonLd data={[breadcrumbLd, appLd, faqLd]} />
