@@ -142,7 +142,7 @@ const FAQ_ITEMS = [
             <li><a href="https://www.law.go.kr/법령/지방세법/제11조" target="_blank" rel="noopener noreferrer">지방세법 제11조</a> — 부동산 취득세 세율</li>
             <li><a href="https://www.law.go.kr/법령/지방세법/제13조의2" target="_blank" rel="noopener noreferrer">지방세법 제13조의2</a> — 다주택자·법인 중과</li>
             <li><a href="https://www.wetax.go.kr" target="_blank" rel="noopener noreferrer">위택스</a> — 지방세 신고·납부</li>
-            <li>함께 보면 좋은 계산기: <Link href="/tools/broker-fee">부동산 중개수수료 계산기</Link> · <Link href="/tools/gift-tax">증여세 계산기</Link> · <Link href="/tools/income-tax">종합소득세 계산기</Link></li>
+            <li>함께 보면 좋은 계산기: <Link href="/tools/broker-fee">부동산 중개수수료 계산기</Link> · <Link href="/tools/gift-tax">증여세 계산기</Link> · <Link href="/tools/property-tax">재산세 계산기</Link> · <Link href="/tools/income-tax">종합소득세 계산기</Link></li>
           </ul>
                   <p>부동산을 팔 계획이라면 <Link href="/tools/capital-gains-tax">양도소득세 계산기</Link>에서 양도차익과 세금을 단계별로 어림해 볼 수 있어요.</p>
         </article>
