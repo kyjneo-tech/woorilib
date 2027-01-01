@@ -37,6 +37,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `/tools/comprehensive-property-tax`,
+      lastModified: new Date("2027-01-01T14:30:00+09:00"),
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
       url: `${SITE.url}/tools/property-tax`,
       lastModified: new Date("2026-12-31T14:30:00+09:00"),
       changeFrequency: "weekly",

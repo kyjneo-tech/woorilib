@@ -135,7 +135,7 @@ export default function PropertyTaxToolPage() {
             <li>공시가격은 시세가 아니라 국토교통부 부동산공시가격 알리미에서 보는 개별·공동주택 공시가격이에요.</li>
             <li>세부담상한이 있어서 실제 고지서는 이 계산기보다 낮을 수 있어요. 직전 연도 세액의 105%(공시가격 3억원 이하), 110%(6억원 이하), 130%(6억원 초과)까지만 늘어나요. 직전 연도 세액을 알면 비교해 보세요.</li>
             <li>도시지역분은 도시지역 중 지자체가 고시한 곳에만 붙어요. 해당하지 않으면 계산기에서 &quot;포함하지 않아요&quot;를 골라요.</li>
-            <li>토지, 상가·사무실 같은 건축물, 종합부동산세는 이 계산기에 넣지 않았어요.</li>
+            <li>토지, 상가·사무실 같은 건축물은 이 계산기에 넣지 않았어요. 공시가격 합계가 9억원(1세대 1주택자 12억원)을 넘으면 <Link href="/tools/comprehensive-property-tax">종합부동산세 계산기</Link>로 따로 계산해요.</li>
             <li>집을 살 때 내는 세금은 <Link href="/tools/acquisition-tax">취득세 계산기</Link>, 팔 때 내는 세금은 <Link href="/tools/capital-gains-tax">양도소득세 계산기</Link>, 가족에게 받을 때는 <Link href="/tools/gift-tax">증여세 계산기</Link>로 따로 확인해요.</li>
             <li>임대 수입이 있으면 재산세와 별개로 <Link href="/tools/income-tax">종합소득세 계산기</Link>로 소득세를 따져 보세요.</li>
           </ul>

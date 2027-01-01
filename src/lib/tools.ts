@@ -2,6 +2,13 @@ export type ToolItem = { href: string; title: string; description: string; tags:
 
 export const TOOLS: ToolItem[] = [
   {
+    href: "/tools/comprehensive-property-tax",
+    title: "2026 종합부동산세 계산기 — 종부세 공시가격별 세액, 1세대 1주택 12억 공제·고령자·장기보유 공제 반영",
+    description:
+      "공시가격 합계로 공제금액, 과세표준, 종부세, 1세대 1주택 세액공제와 농어촌특별세를 단계별로 계산하고 2026년 귀속분 세율표와 예시 10건을 보여 줘요.",
+    tags: ["종합부동산세", "부동산", "보유세"],
+  },
+  {
     href: "/tools/property-tax",
     title: "2026 주택 재산세 계산기 — 공시가격별 재산세·도시지역분·지방교육세, 1세대 1주택 특례 반영",
     description:
