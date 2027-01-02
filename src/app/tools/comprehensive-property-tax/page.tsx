@@ -187,7 +187,7 @@ export default function ComprehensivePropertyTaxToolPage() {
             <li>세부담상한, 합산배제 임대주택, 공동명의 1주택 특례, 법인, 토지분 종부세는 계산에 넣지 않았어요.</li>
             <li>1세대 1주택 해당 여부는 세대 구성, 상속·일시적 2주택 같은 예외 규정에 따라 달라요. 헷갈리면 관할 세무서에 확인하세요.</li>
             <li>재산세 자체는 <Link href="/tools/property-tax">주택 재산세 계산기</Link>로, 집을 팔 때 세금은 <Link href="/tools/capital-gains-tax">양도소득세 계산기</Link>로 나눠서 확인해요.</li>
-            <li>집을 살 때는 <Link href="/tools/acquisition-tax">취득세 계산기</Link>, 가족에게 넘길 때는 <Link href="/tools/gift-tax">증여세 계산기</Link>가 있어요. 임대 수입이 있으면 <Link href="/tools/income-tax">종합소득세 계산기</Link>도 같이 보세요.</li>
+            <li>집을 살 때는 <Link href="/tools/acquisition-tax">취득세 계산기</Link>, 가족에게 넘길 때는 <Link href="/tools/gift-tax">증여세 계산기</Link>, 상속받을 때는 <Link href="/tools/inheritance-tax">상속세 계산기</Link>가 있어요. 임대 수입이 있으면 <Link href="/tools/income-tax">종합소득세 계산기</Link>도 같이 보세요.</li>
           </ul>
           <h2>자주 묻는 질문</h2>
           <h3>종부세는 공시가격이 얼마부터 내나요?</h3>

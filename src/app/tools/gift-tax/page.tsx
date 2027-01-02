@@ -154,7 +154,7 @@ const FAQ_ITEMS = [
             <li><a href="https://www.law.go.kr/법령/상속세및증여세법/제53조" target="_blank" rel="noopener noreferrer">상속세 및 증여세법 제53조</a> — 증여재산공제</li>
             <li><a href="https://www.law.go.kr/법령/상속세및증여세법/제69조" target="_blank" rel="noopener noreferrer">상속세 및 증여세법 제69조</a> — 신고·납부 기한과 신고세액공제</li>
             <li><a href="https://www.nts.go.kr" target="_blank" rel="noopener noreferrer">국세청</a> — 홈택스 증여세 신고 안내</li>
-            <li>함께 보면 좋은 계산기: <Link href="/tools/acquisition-tax">취득세 계산기</Link> · <Link href="/tools/broker-fee">부동산 중개수수료 계산기</Link> · <Link href="/tools/income-tax">종합소득세 계산기</Link></li>
+            <li>함께 보면 좋은 계산기: <Link href="/tools/inheritance-tax">상속세 계산기</Link> · <Link href="/tools/acquisition-tax">취득세 계산기</Link> · <Link href="/tools/broker-fee">부동산 중개수수료 계산기</Link> · <Link href="/tools/income-tax">종합소득세 계산기</Link></li>
           </ul>
                   <p>부동산을 팔 계획이라면 <Link href="/tools/capital-gains-tax">양도소득세 계산기</Link>에서 양도차익과 세금을 단계별로 어림해 볼 수 있어요.</p>
         </article>

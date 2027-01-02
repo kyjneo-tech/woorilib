@@ -130,7 +130,7 @@ export default function CapitalGainsTaxToolPage() {
             <li>1세대 1주택 비과세 요건(보유·거주 기간, 주택 수)은 직접 확인해야 해요. 이 계산기는 &quot;충족&quot;이라고 고르면 12억원까지 비과세로 계산해요.</li>
             <li>양도일·취득일은 계약일이 아니라 원칙적으로 대금을 다 치른 잔금일이에요(잔금 전에 등기했다면 등기접수일). 보유기간이 하루 차이로 세율을 가르는 경우가 있어서 경계일에는 세무서에서 확인해요. 법령은 개정될 수 있으니 양도일 기준으로 시행 중인 내용을 한 번 더 확인해요.</li>
             <li>같은 해에 두 건 이상 팔면 기본공제 250만원은 한 번만 받아요. 이 계산기는 한 건 기준이에요.</li>
-            <li>가족에게 증여받은 집을 팔 때 세금이 달라지는 경우는 <Link href="/tools/gift-tax">증여세 계산기</Link>와 함께 따져 보세요. 집을 계속 갖고 있는 동안 내는 보유세는 <Link href="/tools/property-tax">재산세 계산기</Link>와 <Link href="/tools/comprehensive-property-tax">종합부동산세 계산기</Link>로 확인해요.</li>
+            <li>가족에게 증여받은 집을 팔 때 세금이 달라지는 경우는 <Link href="/tools/gift-tax">증여세 계산기</Link>와 함께 따져 보세요. 상속받은 집을 팔 때는 <Link href="/tools/inheritance-tax">상속세 계산기</Link>로 상속 단계 세금도 확인해요. 집을 계속 갖고 있는 동안 내는 보유세는 <Link href="/tools/property-tax">재산세 계산기</Link>와 <Link href="/tools/comprehensive-property-tax">종합부동산세 계산기</Link>로 확인해요.</li>
             <li>양도소득세가 아닌 다른 소득이 있어 종합소득세를 내야 한다면 <Link href="/tools/income-tax">종합소득세 계산기</Link>로 따로 계산해요.</li>
           </ul>
           <h2>자주 묻는 질문</h2>

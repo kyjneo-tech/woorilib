@@ -2,6 +2,13 @@ export type ToolItem = { href: string; title: string; description: string; tags:
 
 export const TOOLS: ToolItem[] = [
   {
+    href: "/tools/inheritance-tax",
+    title: "2027 상속세 계산기 — 일괄공제 5억·배우자공제·금융재산공제 반영, 상속재산별 세액 예시",
+    description:
+      "상속재산과 자녀 수, 배우자 상속 여부로 일괄공제, 배우자 상속공제, 금융재산공제를 반영해 과세표준과 상속세를 단계별로 계산해요.",
+    tags: ["상속세", "부동산", "상속"],
+  },
+  {
     href: "/tools/comprehensive-property-tax",
     title: "2026 종합부동산세 계산기 — 종부세 공시가격별 세액, 1세대 1주택 12억 공제·고령자·장기보유 공제 반영",
     description:
