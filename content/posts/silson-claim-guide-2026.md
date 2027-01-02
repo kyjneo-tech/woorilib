@@ -136,6 +136,7 @@ coverAlt: "실손보험 청구 절차와 자기부담률 정리 — 우리집 �
 
 - 보험사별 필요 서류가 궁금하다면 [삼성화재 실손보험 청구 서류 정리](/posts/samsung-fire-silson-claim-docs-2026)
 - 잊고 있던 보험금이 있는지 찾으려면 [숨은 보험금 찾기 2026](/posts/hidden-insurance-claim-find-2026)
+- 올해 검진 대상인지 먼저 보려면 [국가건강검진 대상자 조회 방법](/posts/national-health-checkup-guide-2026)
 - 병원비가 연간 크게 나왔다면 [본인부담상한제 환급 정리](/posts/out-of-pocket-cap-refund-2026)
 - 연말정산 때는 [의료비 세액공제 설명](/posts/medical-expense-tax-credit-2026)에서 실손으로 받은 금액을 빼야 하는 점을 확인하세요.
 
